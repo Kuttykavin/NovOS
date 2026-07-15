@@ -1,0 +1,67 @@
+# Build Artifacts
+target/
+build/
+dist/
+iso/
+*.iso
+*.iso.*
+*.img
+*.bin
+*.vdi
+*.vbox
+
+# Logs
+*.log
+logs/
+
+# IDEs
+.vscode/
+.idea/
+
+# AI Working Directories
+.gemini/
+.claude/
+.system_generated/
+
+# Temporary Files
+*.swp
+*.tmp
+*.cache
+.DS_Store
+Thumbs.db
+temp/
+downloads/
+artifacts/
+
+# Rust
+**/*.rs.bk
+Cargo.lock.bk
+
+# Environment
+.env
+.env.*
+
+# Coverage
+coverage/
+*.profraw
+*.profdata
+
+# OS Specific
+# macOS
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Windows
+Desktop.ini
+
+# Generated Documentation
+site/
+book/
+
+# Test Outputs
+screenshots/
+captures/
+benchmarks/output/

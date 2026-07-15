@@ -1,0 +1,9 @@
+id = "nov.garage"
+name = "Garage"
+version = "1.0.0"
+icon = "car"
+entry_point = "bin/garage"
+permissions = [
+    "system.stats.read",
+    "garage.read"
+]
